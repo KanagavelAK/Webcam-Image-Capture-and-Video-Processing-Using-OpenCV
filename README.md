@@ -1,1 +1,1 @@
-# Webcam-Image-Capture-and-Video-Processing-Using-OpenCV
+# Record-Image-Acquisition-using-Web-Camera
